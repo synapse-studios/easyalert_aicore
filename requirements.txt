@@ -1,0 +1,11 @@
+Flask
+Flask-Cors
+sqlalchemy
+pg8000
+cloud-sql-python-connector
+python-dotenv
+gunicorn
+cachetools
+sqlparse
+langchain
+langchain-openai
