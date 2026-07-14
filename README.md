@@ -170,7 +170,7 @@ export PORT=8080
 python run.py
 ```
 
-O serviço ficará acessível em `http://localhost:8080`.
+O serviço ficará acessível em `http://localhost:4000`.
 
 ## Execução com Docker (VPS)
 
@@ -197,8 +197,8 @@ docker build -t easyalert-aicore .
 
 ```bash
 docker run -d \
-  -p 8080:8080 \
-  -e PORT=8080 \
+  -p 4000:4000 \
+  -e PORT=4000 \
   -e INSTANCE_CONNECTION_NAME="..." \
   -e DB_USER="..." \
   -e DB_PASS="..." \
@@ -211,7 +211,7 @@ docker run -d \
 
 3. (Opcional) **Colocar atrás de um Nginx com HTTPS**:
    - Configure um Nginx na VPS ouvindo na porta 443 com certificado TLS (por exemplo, via Let’s Encrypt).
-   - Faça proxy reverso para `http://localhost:8080`.
+   - Faça proxy reverso para `http://localhost:4000`.
    - Restrinja o acesso ao endpoint da API apenas via HTTPS no Nginx.
 
 ## Notas sobre segurança e uso em produção
